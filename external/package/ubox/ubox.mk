@@ -4,7 +4,7 @@
 #
 ################################################################################
 
-UBOX_VERSION = 6f78fa496bf36c55864a41e353df7d13f04b1077
+UBOX_VERSION = e3465c530454c6937ac468ab0d0cd9cfd0f5ad6f
 UBOX_SITE = https://git.openwrt.org/project/ubox.git
 UBOX_SITE_METHOD = git
 UBOX_LICENSE = GPL-2.0

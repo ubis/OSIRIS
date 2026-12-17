@@ -4,7 +4,7 @@
 #
 ################################################################################
 
-UCLIENT_VERSION = daad21fa2c17cae54d37149bf27bb3dd78e50a3f
+UCLIENT_VERSION = 33d346a888bd55b785b55722373b8ba1708e74f2
 UCLIENT_SITE = https://git.openwrt.org/project/uclient.git
 UCLIENT_SITE_METHOD = git
 UCLIENT_LICENSE = ISC
